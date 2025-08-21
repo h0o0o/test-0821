@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>성안고등학교 급식 정보</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>성안고등학교 급식 정보</h1>
+        </header>
+        
+        <main>
+            <div class="date-selector">
+                <label for="meal-date">급식 날짜 선택:</label>
+                <input type="date" id="meal-date" name="meal-date">
+                <button id="search-btn">조회하기</button>
+            </div>
+            
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>급식 정보를 불러오는 중...</p>
+            </div>
+            
+            <div id="meal-info" class="meal-info">
+                <div id="meal-result"></div>
+            </div>
+            
+            <div id="error-message" class="error-message hidden">
+                <p>급식 정보를 불러올 수 없습니다. 날짜를 확인해주세요.</p>
+            </div>
+            
+            <div id="liked-meals" class="liked-meals">
+                <h3>❤️ 좋아하는 메뉴</h3>
+                <div id="liked-meals-list"></div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
